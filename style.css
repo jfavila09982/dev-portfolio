@@ -1,0 +1,86 @@
+body {
+  margin: 0;
+  background-color: #000000;
+  color: #ececec;
+  font-family: Arial, sans-serif;
+}
+
+.header {
+  margin: 0;
+  background-color: #ececec;
+  font-family: 'Consolas', 'Courier New', monospace;
+  color: #000000;
+  text-align: center;   
+ 
+}
+
+.header p {
+  margin: 0;
+}
+
+.content p {
+  font-family: "Courier New", monospace;
+  font-size: 13px;
+  margin-left: 12px;
+}
+
+.introduce-banner {
+  font-family: "Courier New", monospace;
+  font-size: 12px;
+  line-height: 1.5;
+  color: #00ff00;
+  margin: 0;
+  padding: 10px 0 0 20px;
+  animation: blinker 1s step-end infinite; 
+}
+
+/* Terminal command line prompt */
+.terminal-prompt {
+  font-family: 'Consolas', 'Courier New', monospace;
+  font-size: 16px;
+  padding-left: 20px;
+  margin-top: 10px;
+  margin-bottom: 5px;
+}
+
+/* Green for the username/hostname prompt */
+.prompt-text {
+  color: #00ff00;
+}
+
+/* White for the typed command */
+.command-text {
+  color: #ffffff;
+}
+
+/* Blinking cursor attachment on the typed text */
+.command-text::after {
+  content: '█';
+  display: inline-block;
+  margin-left: 3px;
+  color: #00ff00;
+  animation: cursor-blink 1s step-end infinite;
+}
+
+/* Error output styling */
+.error-who-am-i {
+  font-family: 'Consolas', 'Courier New', monospace;
+  font-size: 13px;
+  color: #ff5555; /* Terminal error red */
+  padding-left: 20px;
+  margin: 15px;
+  white-space: pre-wrap;
+}
+
+/* Keyframe Animations */
+@keyframes cursor-blink {
+  50% {
+    opacity: 0;
+  }
+}
+
+@keyframes blinker {
+  60% {
+    opacity: 0; /* Hides ASCII banner at halfway mark */
+  }
+}
